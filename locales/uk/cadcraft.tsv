@@ -127,7 +127,6 @@
 	Bring Annotations to Front	Анотації на передній план
 	built-in	вбудований
 	Bulleted list	Маркований список
-	By default on macOS, trackpad and Magic Mouse scrolling pans the drawing. Enable this to make the wheel always zoom.	Типово в macOS прокручування трекпадом і Magic Mouse панорамує креслення. Увімкніть, щоб коліщатко завжди масштабувало.
 	ByBlock	За блоком
 	ByColor	За кольором
 	ByLayer	За шаром
@@ -580,7 +579,6 @@
 	Modify	Модифікація
 	More than {n} aliases.	Понад {n} псевдонімів.
 	More toolbar commands	Інші команди панелі інструментів
-	Mouse wheel zooms (instead of scrolling)	Коліщатко миші масштабує (замість прокручування)
 	Move sideways to pan; push/pull or twist to zoom.	Рухайте вбік для панорамування; натискайте, тягніть або обертайте для масштабування.
 	Move/Copy/Rotate	Перемістити/Копіювати/Повернути
 	MText	Багаторядковий текст

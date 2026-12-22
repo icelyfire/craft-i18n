@@ -117,7 +117,6 @@
 	Bring Annotations to Front	Porta le annotazioni in primo piano
 	built-in	predefinito
 	Bulleted list	Elenco puntato
-	By default on macOS, trackpad and Magic Mouse scrolling pans the drawing. Enable this to make the wheel always zoom.	Su macOS, per impostazione predefinita, lo scorrimento con trackpad e Magic Mouse sposta il disegno. Attivare questa opzione perché la rotellina faccia sempre zoom.
 	ByBlock	DaBlocco
 	ByColor	DaColore
 	ByLayer	DaLayer
@@ -545,7 +544,6 @@
 menu	Modify	Edita
 	More than {n} aliases.	Più di {n} alias.
 	More toolbar commands	Altri comandi della barra degli strumenti
-	Mouse wheel zooms (instead of scrolling)	La rotellina del mouse fa zoom (invece di scorrere)
 	Move sideways to pan; push/pull or twist to zoom.	Muovere lateralmente per il pan; spingere/tirare o ruotare per lo zoom.
 	Move/Copy/Rotate	Sposta/Copia/Ruota
 	MText	TestoM
